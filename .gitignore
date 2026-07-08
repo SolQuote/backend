@@ -1,0 +1,29 @@
+# Secrets — never commit real API keys. Copy .env.example -> .env locally.
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local runtime database
+*.db
+solquote.db
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

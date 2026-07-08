@@ -1,0 +1,90 @@
+{
+ "name": "buildings/ChIJjzM6pd-mlVQRoFXZyUpPPG4",
+ "center": {
+  "latitude": 45.5586507,
+  "longitude": -122.6395218
+ },
+ "imageryDate": {
+  "year": 2024,
+  "month": 5,
+  "day": 13
+ },
+ "imageryQuality": "HIGH",
+ "solarPotential": {
+  "maxArrayPanelsCount": 8,
+  "roofSegmentStats": [
+   {
+    "pitchDegrees": 21.694248,
+    "azimuthDegrees": 0.7150075,
+    "stats": {
+     "areaMeters2": 14.593675,
+     "sunshineQuantiles": [
+      384.50623,
+      590.76904,
+      875.8705,
+      911.32574,
+      923.3555,
+      932.6232,
+      945.79034,
+      968.5411,
+      1017.5167,
+      1119.3868,
+      1222.8871
+     ],
+     "groundAreaMeters2": 13.56
+    },
+    "center": {
+     "latitude": 45.55866150000001,
+     "longitude": -122.63952049999997
+    },
+    "boundingBox": {
+     "sw": {
+      "latitude": 45.5586492,
+      "longitude": -122.6395635
+     },
+     "ne": {
+      "latitude": 45.558672,
+      "longitude": -122.63947750000001
+     }
+    },
+    "planeHeightAtCenterMeters": 68.300606
+   },
+   {
+    "pitchDegrees": 23.394552,
+    "azimuthDegrees": 182.04956,
+    "stats": {
+     "areaMeters2": 12.486485,
+     "sunshineQuantiles": [
+      462.7596,
+      1054.4745,
+      1138.8706,
+      1185.5831,
+      1219.9587,
+      1241.51,
+      1253.801,
+      1261.3428,
+      1267.5267,
+      1272.4779,
+      1285.9755
+     ],
+     "groundAreaMeters2": 11.46
+    },
+    "center": {
+     "latitude": 45.55863900000001,
+     "longitude": -122.6395232
+    },
+    "boundingBox": {
+     "sw": {
+      "latitude": 45.5586312,
+      "longitude": -122.63956359999999
+     },
+     "ne": {
+      "latitude": 45.5586495,
+      "longitude": -122.63947759999998
+     }
+    },
+    "planeHeightAtCenterMeters": 68.27612
+   }
+  ]
+ }
+}

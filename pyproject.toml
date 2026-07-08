@@ -1,0 +1,28 @@
+[project]
+name = "solquote-backend"
+version = "0.1.0"
+description = "SolQuote backend: deterministic panel-layout and quote engine (FastAPI + Shapely)"
+requires-python = ">=3.13"
+dependencies = [
+    "ezdxf>=1.4.4",
+    "fastapi>=0.139.0",
+    "httpx>=0.28.1",
+    "numpy>=2.5.1",
+    "pillow>=12.3.0",
+    "pydantic>=2.13.4",
+    "pypdfium2>=5.11.0",
+    "python-multipart>=0.0.32",
+    "rasterio>=1.5.0",
+    "shapely>=2.1.2",
+    "uvicorn[standard]>=0.50.2",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
